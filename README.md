@@ -147,7 +147,7 @@ The graphic above is conceptual. Addresses, hostnames, ports, credentials, servi
   <img src="./assets/activity-light.svg" alt="GitHub contributions over the last twelve months: totals, active days, streaks and weekly bars." width="100%">
 </picture>
 
-<sub>212 contributions · 58 active days · current streak: 0 days · longest streak: 12 days. As shown publicly through 2026-12-24.</sub>
+<sub>212 contributions · 58 active days · current streak: 0 days · longest streak: 12 days. As shown publicly through 2026-12-25.</sub>
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/activity-grid-mobile-dark.svg">
